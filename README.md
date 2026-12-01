@@ -32,8 +32,8 @@
 
 1. [Executive Summary](#-executive-summary)
 2. [Physical OBD-II Hardware & Vehicle Integration](#-physical-obd-ii-hardware--vehicle-integration)
-3. [System Architecture & Ingestion Pipeline](#-system-architecture--ingestion-pipeline)
-4. [Comprehensive Feature & Module Inventory](#-comprehensive-feature--module-inventory)
+3. [System Architecture & Ingestion Pipeline](#system-architecture--ingestion-pipeline)
+4. [Comprehensive Feature & Module Inventory](#comprehensive-feature--module-inventory)
    - [4.1 Digital & Analog Instrument Cockpit](#41-high-performance-digital--analog-instrument-cockpit)
    - [4.2 Physics-Based Fuel Modeling & Cost Engine](#42-physics-based-fuel-modeling--range-engine)
    - [4.3 Live Telemetry Sensor Grid](#43-live-telemetry--diagnostic-sensor-grid)
@@ -51,7 +51,8 @@
 6. [Backend & REST/WebSocket API Specification](#-backend--api-specification)
 7. [Visual Design System & Automotive Aesthetics](#-visual-design-system--styling)
 8. [Codebase & Directory Structure](#-codebase--directory-structure)
-9. [Installation & Operational Guide](#-installation--operational-guide)
+9. [Screenshots](#screenshots)
+10. [Installation & Operational Guide](#-installation--operational-guide)
 
 ---
 
@@ -399,6 +400,16 @@ AutoVue/
    - Tap **Connect / OBD Link** in the top navigation bar to establish connection with the telemetry stream.
    - Tap **Insights** to view real-time AI driver behavior classification and mechanical anomaly predictions.
    - Tap **DTC Scanner** to perform an on-demand scan of vehicle diagnostic trouble codes.
+
+---
+## Screenshots
+<img width="720" height="1600" alt="SS2" src="https://github.com/user-attachments/assets/a9410114-baf6-48e7-a9d6-f333844c1917" />
+<img width="720" height="1600" alt="SS1" src="https://github.com/user-attachments/assets/221b1718-0b47-4e10-af45-953ff8a4b25b" />
+<img width="720" height="1600" alt="SS6" src="https://github.com/user-attachments/assets/d637cbd0-672e-429f-aae9-b19055314a4c" />
+<img width="720" height="1600" alt="SS5" src="https://github.com/user-attachments/assets/d9f909db-4489-4eb9-8c99-d84f06aa60f3" />
+<img width="720" height="1600" alt="SS4" src="https://github.com/user-attachments/assets/d95ef28f-4b7c-47ba-b9fd-408b2a0a96df" />
+<img width="720" height="1600" alt="SS3" src="https://github.com/user-attachments/assets/f4b122da-d63d-4480-bc1f-1cc753bd84d8" />
+
 
 ---
 
